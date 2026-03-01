@@ -69,7 +69,7 @@ function Navbar() {
                hover:from-primary/90 hover:via-primary/90 hover:to-primary/90
                hover:text-white
                transition-all duration-500 ease-in-out
-               shadow-lg hover:shadow-xl cursor-pointer"
+               shadow-lg hover:shadow-xl cursor-pointer active:scale-95"
           >
             Hire Me
           </button>

@@ -2,6 +2,7 @@
 export const heroData = {
   name: "Syed Yasir Ali Zafar",
   title: "MERN Stack Developer",
+  location: "Karachi, Pakistan",
   tagline: "I build scalable, modern, and user-focused web applications.",
   description:
     "Passionate Full Stack Developer specializing in React, Node.js, and modern web technologies. I love turning ideas into real-world digital solutions.",
@@ -9,13 +10,28 @@ export const heroData = {
 };
 
 // ================= ABOUT SECTION =================
-export const aboutData = {
-  title: "About Me",
-  description:
-    "I'm a dedicated MERN Stack Developer with strong problem-solving skills and a passion for building efficient and scalable web applications. I enjoy learning new technologies and continuously improving my development skills.",
-  experience: "1+ Years",
-  projects: "10+ Completed Projects",
-};
+export const aboutData = [
+  {
+    id: 1,
+    value: "1+",
+    label: "Years of Experience",
+  },
+  {
+    id: 2,
+    value: "10+",
+    label: "Completed Projects",
+  },
+  {
+    id: 3,
+    value: "8+",
+    label: "Technologies",
+  },
+  {
+    id: 4,
+    value: "95%",
+    label: "Client Satisfaction",
+  },
+];
 
 // ================= NAVIGATION LINKS =================
 export const navLinks = [
